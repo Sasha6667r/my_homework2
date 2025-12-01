@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">homework2</string>
+    <!-- Уведомления -->
+    <string name="notification_channel_name">Клики по GIF</string>
+    <string name="notification_channel_description">Уведомления при нажатии на изображения</string>
+    <string name="notification_title">Изображение</string>
+    <string name="notification_content">Изображение #%1$d</string>
+</resources>
